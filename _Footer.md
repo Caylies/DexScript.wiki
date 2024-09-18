@@ -1,2 +1,1 @@
-Written by DotZZ <br>
-Version 0.3
+For additional help, join the official [DexScript Discord](https://discord.gg/EhCxuNQfzt) server.
