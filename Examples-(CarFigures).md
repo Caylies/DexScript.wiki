@@ -3,6 +3,20 @@
 > [!WARNING]
 > BallsDex uses different field names for their models. The examples below will not work with BallsDex. If you would like to see examples of DexScript used for BallsDex, visit the **Examples (BallsDex)** page.
 
+### CREATE
+
+Creating a Northern Cyprus ball:<br>
+```sql
+CREATE > BALL > Northern Cyprus
+```
+
+Creating an Ancient Corinth ball:<br>
+```sql
+CREATE > BALL > Ancient Corinth
+```
+
+-----------
+
 ### UPDATE
 
 Changing a Roman Empire ball's image credits:<br>
@@ -62,4 +76,13 @@ DISPLAY > BALL > Kingdom of Cyrene > COLLECTION_PICTURE
 Displaying a Macedonia ball's suggester:<br>
 ```sql
 DISPLAY > BALL > Macedonia > CAR_SUGGESTER
+```
+
+-----------
+
+### LIST
+
+Displaying a list of fields a car model has:<br>
+```sql
+LIST > BALL
 ```
