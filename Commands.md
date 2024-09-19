@@ -2,12 +2,28 @@
 
 There are three commands DexScript has at the moment.
 
-1. **UPDATE**
-2. **REMOVE**
-3. **DISPLAY**
+1. **CREATE**
+2. **UPDATE**
+3. **DELETE**
+4. **DISPLAY**
+5. **LIST**
 
 To run a command, you must put `b.run`, swapping `b.` with your bot's prefix. <br>
-If you'd like to see examples of these commands being used, you can check out the **example** page.
+The example page provides examples of these commands being used.
+
+-----------
+
+## CREATE
+
+> [!NOTE]
+> You will need to use the update command to update the created ball.
+
+The `CREATE` command creates a ball depending on the field given. The function is structured like this:<br>
+```sql
+CREATE > BALL > ball_name
+```
+
+- `ball_name` has to be replaced with the country of the ball you are trying to create.
 
 -----------
 
@@ -24,11 +40,11 @@ UPDATE > BALL > ball_name > FIELD > value
 
 -----------
 
-### REMOVE
+### DELETE
 
-The `REMOVE` command deletes a ball depending on the name given:<br>
+The `DELETE` command deletes a ball depending on the name given:<br>
 ```sql
-REMOVE > BALL > ball_name
+DELETE > BALL > ball_name
 ```
 
 - `ball_name` has to be replaced with the country of the ball you are trying to delete.
@@ -44,3 +60,12 @@ DISPLAY > BALL > ball_name > FIELD
 
 - `ball_name` has to be replaced with the country of the ball you are trying to access.
 - `FIELD` has to be replaced with the field you are trying to view. (EXAMPLE: ATTACK)
+
+-----------
+
+### LIST
+
+The `LIST` command displays a list of fields for the specified model:<br>
+```sql
+LIST > BALL
+```
