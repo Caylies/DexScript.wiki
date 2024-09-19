@@ -1,7 +1,21 @@
 ## Examples (BallsDex)
 
 > [!WARNING]
-> CarFigures uses different field names for their models. The examples below will not work with CarFigures. If you would like to see examples of DexScript used for CarFigures, visit the **Examples (CarFigures)** page.
+> CarFigures uses different field names for their models. The examples below will not work with CarFigures. To see examples of DexScript used for CarFigures, visit the **Examples (CarFigures)** page.
+
+### CREATE
+
+Creating a Northern Cyprus ball:<br>
+```sql
+CREATE > BALL > Northern Cyprus
+```
+
+Creating an Ancient Corinth ball:<br>
+```sql
+CREATE > BALL > Ancient Corinth
+```
+
+-----------
 
 ### UPDATE
 
@@ -57,4 +71,13 @@ DISPLAY > BALL > Cyprus > WILD_CARD
 Displaying a Kingdom of Cyrene ball's card art:<br>
 ```sql
 DISPLAY > BALL > Kingdom of Cyrene > COLLECTION_CARD
+```
+
+-----------
+
+### LIST
+
+Displaying a list of fields a ball model has:<br>
+```sql
+LIST > BALL
 ```
