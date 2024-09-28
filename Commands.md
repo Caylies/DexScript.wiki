@@ -1,12 +1,17 @@
 ## Commands
 
-There are three commands DexScript has at the moment.
+There are multiple commands DexScript has at the moment.
 
 1. **CREATE**
 2. **UPDATE**
 3. **DELETE**
 4. **DISPLAY**
 5. **LIST**
+6. **SHOW**
+7. **PUSH**
+8. **FILE**
+9. **LOCAL**
+10. **GLOBAL**
 
 To run a command, you must put `b.run`, swapping `b.` with your bot's prefix. <br>
 The example page provides examples of these commands being used.
