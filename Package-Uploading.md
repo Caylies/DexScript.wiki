@@ -17,6 +17,7 @@ In your package GitHub repository, add a new file called `package.yml` and paste
 * `author` - The author of the package.
 * `logo` (OPTIONAL) - The thumbnail displayed when someone uses the `b.about` command.
 * `color` (OPTIONAL) - The embed color when someone uses the `b.about` command.
+* `restart` - Determines if someone needs to restart their bot to use your package.
 * `supported` - The supported forks your package supports. If your package doesn't support CarFigures, your `supported` field would only include ballsdex.
 * `files` - The files installed when someone installs your package. Every file will be installed in your package folder.
 
