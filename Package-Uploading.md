@@ -36,6 +36,7 @@ author: dot_zz
 
 logo: https://i.imgur.com/uKfx0qO.png
 color: 03BAFC
+restart: false
 
 supported:
   - ballsdex
