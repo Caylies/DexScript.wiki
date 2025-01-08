@@ -12,7 +12,7 @@
 **ERROR: 'Command' is not a valid command**
 - This error will appear when you input a command that doesn't exist.<br>
   For a list of valid commands, check out the [Commands](https://github.com/Dotsian/DexScript/wiki/Commands) page.<br>
-  **EXAMPLE:** b.run `VIEW > BALL > Byzantine Empire > COUNTRY` - `ERROR: 'VIEW' is not a valid command.`
+  **EXAMPLE:** b.run `EAT > BALL > Byzantine Empire > COUNTRY` - `ERROR: 'EAT' is not a valid command.`
 
 ----------
 
