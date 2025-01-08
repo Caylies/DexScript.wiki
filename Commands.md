@@ -5,13 +5,8 @@ There are multiple commands DexScript has at the moment.
 1. **CREATE**
 2. **UPDATE**
 3. **DELETE**
-4. **DISPLAY**
+4. **VIEW**
 5. **LIST**
-6. **SHOW**
-7. **PUSH**
-8. **FILE**
-9. **LOCAL**
-10. **GLOBAL**
 
 To run a command, you must put `b.run`, swapping `b.` with your bot's prefix. <br>
 The example page provides examples of these commands being used.
@@ -21,14 +16,14 @@ The example page provides examples of these commands being used.
 ## CREATE
 
 > [!NOTE]
-> You will need to use the update command to update the created ball.
+> You must use the update command to update the created ball.
 
 The `CREATE` command creates a ball depending on the field given. The function is structured like this:<br>
 ```sql
 CREATE > BALL > ball_name
 ```
 
-- `ball_name` has to be replaced with the country of the ball you are trying to create.
+- `ball_name` has to be replaced with the name of the ball you are trying to create.
 
 -----------
 
@@ -56,11 +51,16 @@ DELETE > BALL > ball_name
 
 -----------
 
-### DISPLAY
+### VIEW
 
-The `DISPLAY` command displays the value of a specified field for a ball:<br>
+The `VIEW` command displays the value of a specified field for a ball:<br>
 ```sql
-DISPLAY > BALL > ball_name > FIELD
+VIEW > BALL > ball_name > FIELD
+```
+
+You can also view a ball's attributes if you remove the `FIELD` parameter:<br>
+```sql
+VIEW > BALL > ball_name
 ```
 
 - `ball_name` has to be replaced with the country of the ball you are trying to access.
