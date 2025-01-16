@@ -56,21 +56,21 @@ REMOVE > BALL > Latin Empire
 
 -----------
 
-### DISPLAY
+### VIEW
 
 Displaying an Ancient Greece ball's health:<br>
 ```sql
-DISPLAY > BALL > Ancient Greece > HEALTH
+VIEW > BALL > Ancient Greece > HEALTH
 ```
 
 Displaying a Cyprus ball's spawn art:<br>
 ```sql
-DISPLAY > BALL > Cyprus > WILD_CARD
+VIEW > BALL > Cyprus > WILD_CARD
 ```
 
 Displaying a Kingdom of Cyrene ball's card art:<br>
 ```sql
-DISPLAY > BALL > Kingdom of Cyrene > COLLECTION_CARD
+VIEW > BALL > Kingdom of Cyrene > COLLECTION_CARD
 ```
 
 -----------
