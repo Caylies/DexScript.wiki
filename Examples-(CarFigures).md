@@ -56,26 +56,26 @@ REMOVE > BALL > Latin Empire
 
 -----------
 
-### DISPLAY
+### VIEW
 
 Displaying an Ancient Greece ball's weight:<br>
 ```sql
-DISPLAY > BALL > Ancient Greece > WEIGHT
+VIEW > BALL > Ancient Greece > WEIGHT
 ```
 
 Displaying a Cyprus ball's spawn art:<br>
 ```sql
-DISPLAY > BALL > Cyprus > SPAWN_PICTURE
+VIEW > BALL > Cyprus > SPAWN_PICTURE
 ```
 
 Displaying a Kingdom of Cyrene ball's card art:<br>
 ```sql
-DISPLAY > BALL > Kingdom of Cyrene > COLLECTION_PICTURE
+VIEW > BALL > Kingdom of Cyrene > COLLECTION_PICTURE
 ```
 
 Displaying a Macedonia ball's suggester:<br>
 ```sql
-DISPLAY > BALL > Macedonia > CAR_SUGGESTER
+VIEW > BALL > Macedonia > CAR_SUGGESTER
 ```
 
 -----------
