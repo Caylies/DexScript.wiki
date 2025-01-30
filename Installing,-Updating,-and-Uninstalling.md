@@ -46,7 +46,7 @@ To install a beta version of DexScript for your Discord bot, copy the code below
 ```py
 import base64, requests
 r = requests.get(
-  "https://api.github.com/repos/Dotsian/DexScript/contents/installer.py",
+  "https://api.github.com/repos/Dotsian/DexScript/contents/DexScript/github/installer.py",
   {"ref": "dev"}
 )
 
