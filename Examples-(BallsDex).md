@@ -1,8 +1,5 @@
 ## Examples (BallsDex)
 
-> [!WARNING]
-> CarFigures uses different field names for their models. The examples below will not work with CarFigures. To see examples of DexScript used for CarFigures, visit the **Examples (CarFigures)** page.
-
 ### CREATE
 
 Creating a Northern Cyprus ball:<br>
@@ -21,7 +18,7 @@ CREATE > BALL > Ancient Corinth
 
 Changing a Roman Empire ball's credits:<br>
 ```sql
-UPDATE > BALL > Roman Empire > CREDITS > dotzz (Spawn & Card)
+UPDATE > BALL > Roman Empire > CREDITS > Cayla (Spawn & Card)
 ```
 
 Changing a Troy ball's spawn art:<br>
