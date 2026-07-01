@@ -39,16 +39,16 @@ UPDATE > BALL > Ancient Athens > ENABLED > True
 
 -----------
 
-### REMOVE
+### DELETE
 
 Deleting a Parthian Empire ball:<br>
 ```sql
-REMOVE > BALL > Parthian Empire
+DELETE > BALL > Parthian Empire
 ```
 
 Deleting a Latin Empire ball:<br>
 ```sql
-REMOVE > BALL > Latin Empire
+DELETE > BALL > Latin Empire
 ```
 
 -----------
